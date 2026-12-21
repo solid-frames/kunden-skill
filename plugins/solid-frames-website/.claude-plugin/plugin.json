@@ -1,0 +1,6 @@
+{
+  "name": "solid-frames-website",
+  "version": "1.0.0",
+  "description": "Hilft Claude, deine Website von Solid Frames sicher zu bearbeiten",
+  "author": { "name": "Solid Frames", "email": "kontakt@solid-frames.de" }
+}
