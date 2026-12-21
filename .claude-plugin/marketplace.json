@@ -1,10 +1,13 @@
 {
   "name": "solid-frames",
   "description": "Skills für Kunden von Solid Frames",
-  "owner": { "name": "Solid Frames" },
+  "owner": {
+    "name": "Solid Frames"
+  },
   "plugins": [
     {
       "name": "solid-frames-website",
+      "displayName": "Solid Frames Website",
       "source": "./plugins/solid-frames-website",
       "description": "Hilft Claude, deine Website von Solid Frames sicher zu bearbeiten"
     }
