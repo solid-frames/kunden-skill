@@ -44,7 +44,17 @@ Hat die Website weitere Sprachen, frag nach einer inhaltlichen Änderung einmal:
 
 **Konfliktmeldung** („changed“, „mismatch“): Jemand hat inzwischen etwas geändert. Neu lesen, Vorschau aktualisieren, neues Ok holen, wenn sich dadurch etwas ändert.
 
-**Immer per E-Mail an Solid Frames:** etwas endgültig löschen, etwas aus dem Papierkorb zurückholen, bestehende Seiten umbenennen, veröffentlichen oder zurückziehen, Formular-Anfragen.
+**Immer per E-Mail an Solid Frames**, weil es über den Konnektor nicht geht:
+
+- bestehende Seiten umbenennen, veröffentlichen oder zurückziehen
+- Beitragsbild oder Kategorien eines Eintrags setzen (Bilder in Feldern des Eintrags, z. B. ein Foto, gehen)
+- etwas endgültig löschen, aus dem Papierkorb zurückholen oder Medien löschen
+- ganze Menüs löschen (einzelne Menüpunkte gehen)
+- Formular-Anfragen lesen, Formulare von Bit Form ändern
+- neue Felder oder Inhaltstypen anlegen
+- viele Inhalte auf einmal übersetzen (einzeln geht es)
+
+Betrifft ein Teil der Aufgabe diese Liste, sag das schon in der Vorschau. Beispiel: Bei einem neuen Eintrag trägt Solid Frames die Kategorie nach. Den Rest erledigst du und schreibst danach die E-Mail.
 
 ### E-Mail an Solid Frames
 
