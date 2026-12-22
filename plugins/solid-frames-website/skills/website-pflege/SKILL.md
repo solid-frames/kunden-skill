@@ -42,6 +42,8 @@ Hat die Website weitere Sprachen, frag nach einer inhaltlichen Änderung einmal:
 
 **HTTP 403 bei jeder Aktion oder gar keine Werkzeuge:** Der Nutzer soll den Konnektor in den Claude-Einstellungen trennen, neu verbinden und einen neuen Chat öffnen. Hilft das nicht: E-Mail.
 
+**Dateien aus dem Chat hochladen geht nicht.** Fotos, PDFs und andere Anhänge lassen sich nicht über den Konnektor in die Website übertragen. Versuch es nicht, auch nicht als base64. Der Nutzer lädt die Datei selbst in der Mediathek hoch (`https://<website>/wp-admin/upload.php`, mit seinem persönlichen Login) und nennt dir den Dateinamen. Dann suchst du sie mit `bricks/find-media` und trägst sie im Eintrag ein. Eine Datei, die schon unter einer öffentlichen Adresse liegt, kannst du mit `bricks/upload-media` übernehmen.
+
 **Konfliktmeldung** („changed“, „mismatch“): Jemand hat inzwischen etwas geändert. Neu lesen, Vorschau aktualisieren, neues Ok holen, wenn sich dadurch etwas ändert.
 
 **Immer per E-Mail an Solid Frames**, weil es über den Konnektor nicht geht:
