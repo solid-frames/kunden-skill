@@ -49,14 +49,14 @@ Hat die Website weitere Sprachen, frag nach einer inhaltlichen Änderung einmal:
 **Immer per E-Mail an Solid Frames**, weil es über den Konnektor nicht geht:
 
 - bestehende Seiten umbenennen, veröffentlichen oder zurückziehen
-- Beitragsbild oder Kategorien eines Eintrags setzen (Bilder in Feldern des Eintrags, z. B. ein Foto, gehen)
+- Beitragsbild oder Kategorien eines Eintrags setzen (über Felder des Eintrags gehen Bilder, z. B. ein Foto, und Kategorien, siehe „Kategorien über ein Feld“)
 - etwas endgültig löschen, aus dem Papierkorb zurückholen oder Medien löschen
 - ganze Menüs löschen (einzelne Menüpunkte gehen)
 - Formular-Anfragen lesen, Formulare von Bit Form ändern
 - neue Felder oder Inhaltstypen anlegen
 - viele Inhalte auf einmal übersetzen (einzeln geht es)
 
-Betrifft ein Teil der Aufgabe diese Liste, sag das schon in der Vorschau. Beispiel: Bei einem neuen Eintrag trägt Solid Frames die Kategorie nach. Den Rest erledigst du und schreibst danach die E-Mail.
+Betrifft ein Teil der Aufgabe diese Liste, sag das schon in der Vorschau. Beispiel: Bei einem neuen Eintrag ohne Kategorie-Feld trägt Solid Frames die Kategorie nach. Den Rest erledigst du und schreibst danach die E-Mail.
 
 ### E-Mail an Solid Frames
 
@@ -71,6 +71,11 @@ Formuliere sie fertig vor, der Nutzer schickt sie selbst ab:
 Abilities rufst du über `mcp-adapter-execute-ability` auf.
 
 - **Einträge** (z. B. Fallstudien, Artikel, Personen): `sf/list-entries`, `sf/get-entry`, `sf/create-entry`, `sf/update-entry`, `sf/delete-entry`. Beim Ändern `expected_modified` aus `sf/get-entry` mitgeben. Fehlen die `sf/`-Abilities, hat die Website diese Einträge nicht freigeschaltet.
+- **Kategorien über ein Feld** (z. B. für die Filter einer Übersichtsseite): Manche Einträge haben in `sf/get-entry` ein Feld mit den Nummern der gewählten Kategorien, oft `filter_…`. Darüber änderst du sie mit `sf/update-entry`.
+  - Namen und Nummern findest du mit `pllat/list-items` (`status: any`, `kind: term`, `per_page: 200`, `type` = Name der Kategorienart).
+  - Der neue Wert ersetzt die ganze Auswahl. Gib immer alle gewünschten Kategorien mit.
+  - Dem Nutzer nennst du die Namen, alt und neu. Neue Kategorien anlegen geht so nicht.
+  - Übersetzte Einträge haben eigene Nummern. Trag deutsche Nummern nicht in den übersetzten Eintrag ein, sondern frag nach der Übersetzung und prüfe danach dessen Feld.
 - **Seiten und Design:** `bricks/start-here` erklärt die Wege. Abweichend davon:
   - Mehrere Seiten änderst du einzeln mit `bricks-commit-agent-file` oder `bricks-commit-exact-site-edits`. `bricks/apply-site-changeset` schlägt derzeit fehl.
   - Welche Elemente es gibt, siehst du an vorhandenen Seiten (`bricks/get-page-elements`), ihre Einstellungen mit `bricks/get-element-schema`. Eine Gesamtliste der Elemente ist nicht freigegeben.
