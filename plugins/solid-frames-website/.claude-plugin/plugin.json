@@ -1,7 +1,7 @@
 {
   "name": "solid-frames-website",
   "displayName": "Solid Frames Website",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Hilft Claude, deine Website von Solid Frames sicher zu bearbeiten",
   "author": {
     "name": "Solid Frames",
