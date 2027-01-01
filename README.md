@@ -13,4 +13,4 @@ Den Konnektor richtet Solid Frames mit dir ein. Fragen: kontakt@solid-frames.de
 
 ## Für Solid Frames
 
-Bei jeder Änderung die `version` in `plugins/solid-frames-website/.claude-plugin/plugin.json` erhöhen. Das Repo ist öffentlich: keine Kundennamen, Websites oder Sicherheitsdetails.
+Das Repo ist öffentlich: keine Kundennamen, Websites oder Sicherheitsdetails. Den Ablauf für neue Versionen beschreibt das interne Handbuch.
